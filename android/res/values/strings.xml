@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EniClicker</string>
+    <string name="accessibility_desc">按方案在屏幕上执行点击手势</string>
+    <string name="accessibility_summary">执行点击脚本所需</string>
+</resources>

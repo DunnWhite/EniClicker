@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="16dp"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="16sp"
+            android:textColor="@color/text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="方案设置"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-medium" />
+        <TextView
+            android:textSize="20sp"
+            android:textColor="@color/text_secondary"
+            android:gravity="center_horizontal|center_vertical"
+            android:id="@+id/se_close"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:text="×" />
+    </LinearLayout>
+    <TextView
+        android:textSize="11sp"
+        android:textColor="@color/text_secondary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="方案名称" />
+    <EditText
+        android:textSize="14sp"
+        android:textColor="@color/text"
+        android:textColorHint="@color/text_secondary"
+        android:id="@+id/se_name"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="4dp"
+        android:singleLine="true"
+        android:maxLength="40"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:importantForAutofill="no" />
+    <TextView
+        android:textSize="11sp"
+        android:textColor="@color/text_secondary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="循环次数" />
+    <EditText
+        android:textSize="14sp"
+        android:textColor="@color/text"
+        android:textColorHint="@color/text_secondary"
+        android:gravity="center_vertical"
+        android:id="@+id/se_loops"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="4dp"
+        android:hint="0 表示无限循环"
+        android:singleLine="true"
+        android:maxLength="7"
+        android:inputType="number"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:importantForAutofill="no" />
+    <TextView
+        android:textSize="11sp"
+        android:textColor="@color/text_secondary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="每轮间隔（毫秒）" />
+    <EditText
+        android:textSize="14sp"
+        android:textColor="@color/text"
+        android:textColorHint="@color/text_secondary"
+        android:gravity="center_vertical"
+        android:id="@+id/se_interval"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="4dp"
+        android:hint="0 表示不等待"
+        android:singleLine="true"
+        android:maxLength="7"
+        android:inputType="number"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:importantForAutofill="no" />
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="12dp">
+        <CheckBox
+            android:textSize="13sp"
+            android:textColor="@color/text"
+            android:id="@+id/se_offset_enable"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:text="启用随机偏移"
+            android:layout_weight="1"
+            android:buttonTint="@color/accent" />
+        <EditText
+            android:textSize="14sp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_secondary"
+            android:gravity="center_horizontal|center_vertical"
+            android:id="@+id/se_offset_px"
+            android:background="@drawable/bg_field"
+            android:layout_width="110dp"
+            android:layout_height="44dp"
+            android:hint="最大像素"
+            android:singleLine="true"
+            android:maxLength="3"
+            android:inputType="number"
+            android:layout_marginStart="8dp"
+            android:importantForAutofill="no" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:layout_marginTop="14dp">
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+        <TextView
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            android:gravity="center_horizontal|center_vertical"
+            android:id="@+id/se_cancel"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="取消"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+        <TextView
+            android:textSize="13sp"
+            android:textColor="@color/white"
+            android:gravity="center_horizontal|center_vertical"
+            android:id="@+id/se_apply"
+            android:background="@drawable/bg_primary"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="应用"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:layout_marginStart="6dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,8 @@
+src/com/eni/eniclicker/ScriptStore.java
+src/com/eni/eniclicker/ClickService.java
+src/com/eni/eniclicker/EditOverlayService.java
+src/com/eni/eniclicker/MainActivity.java
+src/com/eni/eniclicker/OverlayService.java
+src/com/eni/eniclicker/Script.java
+src/com/eni/eniclicker/ScriptCodec.java
+build/gen/com/eni/eniclicker/R.java

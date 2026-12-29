@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/handle_text"
+    android:layout_width="64dp"
+    android:layout_height="40dp"
+    android:background="@drawable/bg_overlay_pill"
+    android:elevation="12dp"
+    android:gravity="center"
+    android:text="显示"
+    android:textColor="@color/white"
+    android:textSize="12sp" />

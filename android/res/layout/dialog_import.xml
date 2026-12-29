@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="4dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="22dp"
+    android:paddingEnd="22dp">
+    <EditText
+        android:textSize="13sp"
+        android:textColor="@color/text"
+        android:textColorHint="@color/text_secondary"
+        android:gravity="start|top"
+        android:id="@+id/et_code"
+        android:background="@drawable/bg_field"
+        android:padding="14dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="粘贴 ENI1- 开头的脚本码"
+        android:minLines="5"
+        android:inputType="text|textMultiLine|textNoSuggestions"
+        android:importantForAutofill="no" />
+</LinearLayout>
